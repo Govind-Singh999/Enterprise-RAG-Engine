@@ -13,7 +13,7 @@ class Chunk:
 def load(folder):
     out=[]
     for p in sorted(Path(folder).glob('*.txt')):
-        if p.is_symlink(): continue
+        if p.is_symlink() or not p.is_file(): continue
         for i,t in enumerate(re.split(r'\n\s*\n',p.read_text(encoding='utf8')),1):
             if t.strip(): out.append(Chunk(p.name,i,t.strip()))
     return out

@@ -1,0 +1,5 @@
+[
+ {"query_id":"q-perfect","ranked_ids":["d1","d2","d3"],"relevant_ids":["d1","d2"]},
+ {"query_id":"q-partial","ranked_ids":["d4","d2"],"relevant_ids":["d2","d5"]},
+ {"query_id":"q-unanswerable","ranked_ids":[],"relevant_ids":[]}
+]

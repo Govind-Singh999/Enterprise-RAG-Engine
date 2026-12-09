@@ -43,7 +43,7 @@ class Store:
         return len(rows)
 
     def search(self, question, k=3):
-        if not isinstance(k,int) or not 1 <= k <= 100:
+        if type(k) is not int or not 1 <= k <= 100:
             raise ValueError('k must be 1..100')
         q = set(tokens(question))
         if not q:
@@ -70,6 +70,8 @@ class Store:
 
     def verify(self, citation):
         try:
+            if type(citation['paragraph']) is not int or citation['paragraph'] < 1:
+                return False
             row = self.db.execute('SELECT text,hash FROM chunks WHERE source=? AND paragraph=?',(citation['source'],citation['paragraph'])).fetchone()
             return bool(row and citation['excerpt']==row[0] and citation['sha256']==row[1]==digest(row[0]))
         except (KeyError,TypeError,sqlite3.InterfaceError,sqlite3.ProgrammingError):

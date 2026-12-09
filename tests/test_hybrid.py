@@ -60,3 +60,9 @@ class HybridTests(unittest.TestCase):
     def test_bounds(self):
         with self.assertRaises(ValueError): self.store.search('audit logs',0)
         with self.assertRaises(ValueError): evaluate(self.store,[])
+
+    def test_strict_locator_and_limit(self):
+        c = self.store.search('audit logs',1)[0]
+        self.assertFalse(self.store.verify(dict(c,paragraph=True)))
+        self.assertFalse(self.store.verify(dict(c,paragraph='1')))
+        with self.assertRaises(ValueError): self.store.search('audit logs',True)

@@ -75,3 +75,7 @@ Tests cover exact and typo-tolerant retrieval, abstention, persistent reopening,
 This is a hybrid lexical, extractive retrieval prototype, not neural semantic search or an LLM-generated answer system. Thresholds are heuristic and uncalibrated. It scans the corpus in memory, so large-scale latency and capacity remain untested. No document-level authorization, encryption, PDF ingestion, adversarial-content filtering or external knowledge verification is provided. Stored text is plaintext; keep databases and private documents outside public repositories. Future work: embeddings, broader held-out evaluation, citation relevance, access control, and performance profiling.
 
 The original `rag.py`, existing tests and corpus are unchanged. No proprietary OMEGA code is included.
+
+### Portfolio regression fix — 2026-12-09
+
+14/14 tests passed in a fresh local Linux / Python 3.13.5 run. The hybrid retriever now rejects Boolean search limits and non-integer or non-positive citation paragraph locators. No new neural retrieval or live LLM functionality is claimed.

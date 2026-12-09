@@ -1,4 +1,8 @@
-# Enterprise-RAG-Engine
+# Enterprise RAG Engine | BM25, Hybrid Lexical Retrieval & Evidence Verification
+
+[Explore the public project directory](https://github.com/Govind-Singh999/AgentForge-AI/blob/main/PORTFOLIO.md)
+
+**GOVIND AI LABS — Govind Singh Kushwah**
 An inspectable retrieval and grounded extractive QA baseline for enterprise knowledge documents.
 
 ```mermaid
@@ -85,3 +89,7 @@ The original `rag.py`, existing tests and corpus are unchanged. No proprietary O
 The original AI-assisted portfolio implementation maintained by GOVIND AI LABS (Govind Singh Kushwah) is distributed under the [MIT License](LICENSE). Copyright (c) 2026 Govind Singh Kushwah, to the extent copyright is held in the original material. This license does not relicense third-party components, model weights, external services, or separately licensed materials. The root license covers the original retrieval implementation, tests, and authored synthetic examples and documentation; no proprietary OMEGA material is included.
 
 License added 2026-12-09 following the repository owner's request, review of available ownership metadata and commit history, and inspection of original source imports and notices. This provenance review is not an independent legal copyright determination. Preserve all applicable third-party notices.
+
+## Related work
+
+Local document retrieval, BM25 and character-trigram cosine search with citation integrity and abstention. This is an extractive baseline; neural embeddings and generative RAG remain future work. Explore related prototypes in the [GOVIND AI LABS portfolio](https://github.com/Govind-Singh999/AgentForge-AI/blob/main/PORTFOLIO.md).

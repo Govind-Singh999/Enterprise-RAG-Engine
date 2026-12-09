@@ -97,3 +97,15 @@ Local document retrieval, BM25 and character-trigram cosine search with citation
 ## Contribution workflow
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) for focused improvements and reproducible synthetic regression tests.
+
+
+## Retrieval quality benchmark
+
+Independent AI-assisted offline evaluator: precision@k, recall@k, reciprocal rank@k, binary nDCG@k and unanswerable abstention. Macro ranking metrics use answerable cases only; precision divides by k. Input is explicit relevance judgments, not automatic truth labels. No retriever or neural model is bundled. The synthetic examples establish metric behavior, not enterprise accuracy.
+
+```sh
+python retrieval_eval.py examples/ranking-evaluation.json --k 2
+python -m unittest discover -s tests -v
+```
+
+Research references: [FAISS](https://github.com/facebookresearch/faiss) (MIT), [Sentence Transformers](https://github.com/huggingface/sentence-transformers) (Apache-2.0) and [Qdrant](https://github.com/qdrant/qdrant) (Apache-2.0). Root licenses inspected; these are ecosystem references only, no upstream code, model or data bundled. The original utility follows this repository's existing MIT license.

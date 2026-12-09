@@ -1,0 +1,8 @@
+[
+  {"question":"retention period for audit logs","expected":[["security.txt",1]]},
+  {"question":"multi-factor authentication","expected":[["security.txt",2]]},
+  {"question":"critical incidents escalation","expected":[["operations.txt",1]]},
+  {"question":"backup restoration exercises","expected":[["operations.txt",2]]},
+  {"question":"spacecraft launch date","expected":[]},
+  {"question":"volcano eruption forecast","expected":[]}
+]

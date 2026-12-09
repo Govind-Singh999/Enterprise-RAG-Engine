@@ -79,3 +79,9 @@ The original `rag.py`, existing tests and corpus are unchanged. No proprietary O
 ### Portfolio regression fix — 2026-12-09
 
 14/14 tests passed in a fresh local Linux / Python 3.13.5 run. The hybrid retriever now rejects Boolean search limits and non-integer or non-positive citation paragraph locators. No new neural retrieval or live LLM functionality is claimed.
+
+## License and attribution
+
+The original AI-assisted portfolio implementation maintained by GOVIND AI LABS (Govind Singh Kushwah) is distributed under the [MIT License](LICENSE). Copyright (c) 2026 Govind Singh Kushwah, to the extent copyright is held in the original material. This license does not relicense third-party components, model weights, external services, or separately licensed materials. The root license covers the original retrieval implementation, tests, and authored synthetic examples and documentation; no proprietary OMEGA material is included.
+
+License added 2026-12-09 following the repository owner's request, review of available ownership metadata and commit history, and inspection of original source imports and notices. This provenance review is not an independent legal copyright determination. Preserve all applicable third-party notices.

@@ -93,3 +93,7 @@ License added 2026-12-09 following the repository owner's request, review of ava
 ## Related work
 
 Local document retrieval, BM25 and character-trigram cosine search with citation integrity and abstention. This is an extractive baseline; neural embeddings and generative RAG remain future work. Explore related prototypes in the [GOVIND AI LABS portfolio](https://github.com/Govind-Singh999/AgentForge-AI/blob/main/PORTFOLIO.md).
+
+## Contribution workflow
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) for focused improvements and reproducible synthetic regression tests.

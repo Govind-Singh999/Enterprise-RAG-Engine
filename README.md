@@ -20,3 +20,7 @@ The baseline uses lexical BM25 retrieval and returns direct excerpts with paragr
 ## Project status
 AI-assisted educational portfolio prototype; synthetic examples only. Review and adapt before claiming expertise. Not production-ready. Python 3.10+, standard library only.
 Run tests from this project folder: `python -m unittest discover -s tests -v`.
+
+## Reproducible evaluation
+
+The CLI returns evidence_found or insufficient_evidence, with filename, paragraph, excerpt and score for supporting evidence. Run the examples and supplied unit tests. Build a synthetic dataset of answerable and unanswerable questions; measure recall@k, evidence precision and abstention behavior. Record dataset version and commit. The loader reads top-level TXT files and skips symlinks, but does not enforce access controls. Use fictional or authorized documents; do not publish confidential knowledge bases. No fresh test run or measured accuracy is claimed here.
